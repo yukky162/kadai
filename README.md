@@ -48,7 +48,21 @@ $ seq 5 | ./stats --min --max
    テスト済みバージョン: 3.10〜3.14
 
 ## テスト環境
--Ubuntu 24.04 LTS
+- Ubuntu 24.04 LTS
 
 
 
+
+## ライセンス
+
+このソフトウェアパッケージは，3条項BSDライセンスの下，再頒布および使用が許可されます．
+
+© 2026 Yukie Higuchi
+
+## インストール方法
+
+```bash
+git clone https://github.com/yukky162/kadai.git
+cd kadai
+chmod +x stats
+```
