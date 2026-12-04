@@ -10,14 +10,14 @@ ng () {
 res=0
 
 ### NORMAL INPUT ###
-expected=$'count: 5\nsum: 15\nmean: 3.0\nmin: 1\nmax: 5'
+expected=$'5\n15\n3.0\n1\n5'
 out=$(seq 5 | ./stats)
 [ "$?" = 0 ]                 || ng "$LINENO"
 [ "${out}" = "${expected}" ] || ng "$LINENO"
 
 out=$(seq 5 | ./stats --min --max)
 [ "$?" = 0 ]                 || ng "$LINENO"
-[ "${out}" = $'min: 1\nmax: 5' ] || ng "$LINENO"
+[ "${out}" = $'1\n5' ] || ng "$LINENO"
 
 ### STRANGE INPUT ###
 out=$(echo あ | ./stats 2>/dev/null)

@@ -68,7 +68,7 @@ def main():
     }
 
     for field in fields:
-        print(f"{field}: {values[field]}")
+        print(values[field])
 
 
 if __name__ == "__main__":
